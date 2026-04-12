@@ -1,308 +1,348 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vikram Singh - Performance Marketer</title>
-    <!-- Load Tailwind CSS -->
+    <title>Vikram Singh | Performance Marketing & Google Ads Expert</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        /* Custom Styles & Colors */
-        :root {
-            --primary-color: #10b981; /* Emerald Green */
-            --dark-bg: #1f2937;      /* Gray 800 */
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#1e40af',
+                        dark: '#0f172a',
+                    }
+                }
+            }
         }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
         body {
             font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-            background-color: #f9fafb;
         }
-        .text-primary { color: var(--primary-color); }
-        .bg-primary { background-color: var(--primary-color); }
-        .bg-dark { background-color: var(--dark-bg); }
-
-        /* Custom Scroll Indicator for Nav */
-        .nav-link:hover {
-            color: var(--primary-color);
-        }
-
-        /* Responsive Button Styling */
-        .btn-primary {
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 10px rgba(16, 185, 129, 0.4);
-        }
-        .btn-primary:hover {
-            background-color: #059669; /* Darker Emerald */
-            transform: translateY(-2px);
-            box-shadow: 0 6px 15px rgba(16, 185, 129, 0.6);
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
     </style>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-primary selection:text-white">
 
-    <!-- Navigation Bar -->
-    <nav class="bg-dark text-white sticky top-0 z-50 shadow-lg">
-        <div class="max-w-6xl mx-auto px-4">
+    <!-- Promo Banner (The Trojan Horse Offer) -->
+    <div class="bg-dark text-white text-center py-3 px-4 text-sm font-medium tracking-wide">
+        <span class="inline-block mr-2">🚀</span> 
+        Stop losing paid traffic. Claim your <span class="text-blue-400 font-bold">FREE Automated Email Funnel Setup</span> when we discuss your Google Ads. 
+        <a href="#contact" class="underline ml-2 hover:text-blue-300 transition-colors">Claim Offer &rarr;</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
-                <a href="#hero" class="text-2xl font-extrabold tracking-wider">VIKRAM SINGH</a>
-                <div class="flex space-x-6 text-sm sm:text-base font-medium">
-                    <a href="#services" class="nav-link transition duration-300">Services</a>
-                    <a href="#about" class="nav-link transition duration-300">My Edge</a>
-                    <a href="#expertise" class="nav-link transition duration-300">Expertise</a>
-                    <a href="#contact" class="nav-link transition duration-300">Contact</a>
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-bold text-xl tracking-tight text-dark">Vikram<span class="text-primary">Singh</span>.</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+                    <a href="#services" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+                    <a href="#experience" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Experience</a>
+                    <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-secondary transition-colors shadow-sm">Free Account Audit</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-dark focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
                 </div>
             </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">About</a>
+            <a href="#services" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">Services</a>
+            <a href="#experience" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">Experience</a>
+            <a href="#contact" class="block px-3 py-2 text-base font-medium text-primary font-bold hover:bg-slate-50 rounded-md">Free Account Audit</a>
         </div>
     </nav>
 
-    <!-- 1. Hero Section -->
-    <section id="hero" class="bg-dark text-white pt-24 pb-32">
-        <div class="max-w-6xl mx-auto px-4 text-center">
-            <p class="text-xl font-medium text-primary mb-3">7+ Years of Vendor Expertise</p>
-            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
-                Turn Clicks into **Clients** with <span class="text-primary block sm:inline">Google Ads Mastery.</span>
-            </h1>
-            <p class="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto mb-10">
-                I am a results-driven Digital Marketing Specialist providing strategic **Performance Marketing** and **ROI-focused** campaign management for businesses worldwide.
-            </p>
-            <a href="#contact" class="btn-primary inline-block bg-primary text-gray-900 px-10 py-4 text-lg font-bold rounded-full uppercase tracking-wider">
-                Start Your Campaign
-            </a>
-        </div>
-    </section>
-
-    <!-- 2. Services Section -->
-    <section id="services" class="py-20 bg-white">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Core Marketing Services</h2>
-            <p class="text-xl text-center text-gray-500 mb-12">Actionable strategies for measurable results and maximum ROI.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Service 1: Google Ads Mastery -->
-                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transform hover:scale-[1.02] transition duration-300">
-                    <div class="text-4xl text-primary mb-3">🎯</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Full-Stack Campaign Management</h3>
-                    <p class="text-gray-600 text-sm">
-                        End-to-end management across platforms: **Google Ads, Search Ads 360 (SA360), and Display & Video 360 (DV360)**. Focus on advanced bid optimization, comprehensive keyword strategy, and full-funnel activation.
-                    </p>
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-24 lg:pt-32 lg:pb-40 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold uppercase tracking-wider mb-6">
+                    <span class="relative flex h-2 w-2">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                    </span>
+                    Accepting New SMB Clients
                 </div>
-                <!-- Service 2: Strategy & Consulting -->
-                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transform hover:scale-[1.02] transition duration-300">
-                    <div class="text-4xl text-primary mb-3">📈</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Measurement & Platform Architecture</h3>
-                    <p class="text-gray-600 text-sm">
-                        Deep expertise in **Google Analytics (GA4 & 360), Google Tag Manager (GTM), and Campaign Manager 360**. I ensure accurate tracking, transparent ROI reporting, and robust data integrity across all marketing efforts.
-                    </p>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-dark tracking-tight leading-tight mb-6">
+                    Stop Wasting Your <span class="gradient-text">Google Ads</span> Budget.
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed">
+                    I help Small & Medium Businesses turn expensive clicks into high-quality leads. With over 9 years of ITES experience and extensive direct-to-client work at Cognizant, I don't just manage ad spend—I optimize for ROI.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="inline-flex justify-center items-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-secondary transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+                        Claim Your Free Audit
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#services" class="inline-flex justify-center items-center gap-2 bg-white text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-slate-50 transition-all shadow-sm">
+                        See How I Do It
+                    </a>
                 </div>
-                <!-- Service 3: Training & Audits -->
-                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transform hover:scale-[1.02] transition duration-300">
-                    <div class="text-4xl text-primary mb-3">🛠️</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Local, Technical SEO & Audits</h3>
-                    <p class="text-gray-600 text-sm">
-                        Consultation on core web vitals, local presence via **Google Business Profile**, and site performance through **Google Search Console**. Ensures your organic and paid traffic work synergistically.
-                    </p>
-                </div>
+                <p class="mt-6 text-sm text-slate-500 font-medium">Includes a complimentary Automated Lead Nurture Email build ($500 value).</p>
             </div>
         </div>
+        
+        <!-- Background decoration -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-50 rounded-full blur-3xl -z-10 opacity-50"></div>
     </section>
 
-    <!-- 3. Why Choose Me (My Edge) -->
-    <section id="about" class="py-20 bg-gray-50">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">My Unique Edge: Training & Technology</h2>
-            <p class="text-xl text-center text-gray-500 mb-12 max-w-3xl mx-auto">
-                My background isn't just marketing; it's a blend of high-level training, operational excellence, and cutting-edge cloud architecture.
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <!-- Feature 1: Training & Coaching -->
-                <div class="flex items-start p-6 rounded-lg bg-white shadow-xl">
-                    <div class="w-12 h-12 bg-primary/20 text-primary flex items-center justify-center rounded-full text-2xl flex-shrink-0 mr-4">💡</div>
-                    <div>
-                        <h4 class="text-xl font-semibold mb-2">Consultant & Trainer Mindset</h4>
-                        <p class="text-gray-600">I don't just execute; I educate. My experience as a **Training Specialist** for Google Ads programs means I can clearly articulate the 'why' behind every strategy, providing true consultative value.</p>
-                    </div>
-                </div>
-                <!-- Feature 2: Operational Excellence -->
-                <div class="flex items-start p-6 rounded-lg bg-white shadow-xl">
-                    <div class="w-12 h-12 bg-primary/20 text-primary flex items-center justify-center rounded-full text-2xl flex-shrink-0 mr-4">✅</div>
-                    <div>
-                        <h4 class="text-xl font-semibold mb-2">Process & Reliability Focused</h4>
-                        <p class="text-gray-600">With experience maintaining **90%+ FCR rates** and exceeding SLAs in ITES, I bring a rigor to campaign management that ensures stability, efficiency, and consistent delivery of results.</p>
-                    </div>
-                </div>
-                <!-- Feature 3: AI & Future-Proofing -->
-                <div class="flex items-start p-6 rounded-lg bg-white shadow-xl">
-                    <div class="w-12 h-12 bg-primary/20 text-primary flex items-center justify-center rounded-full text-2xl flex-shrink-0 mr-4">🤖</div>
-                    <div>
-                        <h4 class="text-xl font-semibold mb-2">Leveraging Generative AI & Cloud</h4>
-                        <p class="text-gray-600">I pioneered the integration of **Generative AI LLMs** in training. I utilize this advanced technological understanding to create innovative, data-driven marketing approaches.</p>
-                    </div>
-                </div>
-                <!-- Feature 4: Strategic Alignment -->
-                <div class="flex items-start p-6 rounded-lg bg-white shadow-xl">
-                    <div class="w-12 h-12 bg-primary/20 text-primary flex items-center justify-center rounded-full text-2xl flex-shrink-0 mr-4">🎯</div>
-                    <div>
-                        <h4 class="text-xl font-semibold mb-2">Translating Goals to Strategy</h4>
-                        <p class="text-gray-600">I specialize in successfully guiding new-to-Google customers to align their business objectives with sustainable, high-ROI advertising solutions across all platforms (Search, Display, Video, App).</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Expertise & Certifications Section -->
-    <section id="expertise" class="py-20 bg-dark text-white">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-4xl font-bold text-center text-white mb-4">Deep Technical Credentials</h2>
-            <p class="text-xl text-center text-gray-400 mb-12">Validated knowledge in both the advertising ecosystem and cloud infrastructure.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <!-- Certifications Column -->
+    <!-- Stats/Logos Section -->
+    <section class="border-y border-slate-200 bg-white py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-slate-100">
                 <div>
-                    <h3 class="text-2xl font-semibold mb-4 text-primary">Marketing & Cloud Certifications</h3>
-                    <ul class="space-y-3">
-                        <li class="p-3 bg-gray-700 rounded-lg flex items-center">
-                            <span class="mr-3 text-primary">✓</span> **Google Ads:** Search & Measurement
-                        </li>
-                        <li class="p-3 bg-gray-700 rounded-lg flex items-center">
-                            <span class="mr-3 text-primary">✓</span> **Google Analytics** Individual Qualification
-                        </li>
-                        <li class="p-3 bg-gray-700 rounded-lg flex items-center">
-                            <span class="mr-3 text-primary">✓</span> **Microsoft Azure:** Architect Technologies (AZ-303, AZ-305)
-                        </li>
-                        <li class="p-3 bg-gray-700 rounded-lg flex items-center">
-                            <span class="mr-3 text-primary">✓</span> **AWS:** Solutions Architect - Associate
-                        </li>
-                        <li class="p-3 bg-gray-700 rounded-lg flex items-center">
-                            <span class="mr-3 text-primary">✓</span> **Google Cloud Platform (GCP)** Architect
-                        </li>
+                    <p class="text-3xl font-bold text-dark mb-1">9+</p>
+                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">Years Experience</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold text-dark mb-1">90%+</p>
+                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">First Call Resolution</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold text-dark mb-1">Google</p>
+                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">Ads & Cloud Certified</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold text-dark mb-1">ROI</p>
+                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">Driven Approach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Strategy Section -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">The Performance Growth System</h2>
+                <p class="text-slate-600 text-lg">A holistic approach to stop the bleeding on ad spend and maximize the value of every lead that clicks your ads.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="mouse-pointer-click" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Google Ads Optimization</h3>
+                    <p class="text-slate-600 mb-4 leading-relaxed">Complete restructuring of your Search, Display, and Performance Max campaigns. I optimize bids, write compelling ad copy, and utilize negative keyword lists to ensure you only pay for high-intent traffic.</p>
+                    <ul class="space-y-2 text-sm text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Audience Segmentation</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Keyword Harvesting</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> ROI & Conversion Tracking</li>
                     </ul>
                 </div>
-                
-                <!-- Technical Skills Column -->
-                <div>
-                    <h3 class="text-2xl font-semibold mb-4 text-primary">Technical Toolkit</h3>
-                    <div class="flex flex-wrap gap-3">
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Google Ads</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Search Ads 360 (SA360)</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Display & Video 360 (DV360)</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Google Analytics 360 (GA360)</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Campaign Manager 360</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Google Tag Manager (GTM)</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Google Search Console</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Google Business Profile</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">Generative AI LLMs Integration</span>
-                        <span class="bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-sm">IT Support & Troubleshooting</span>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow relative overflow-hidden group ring-2 ring-primary">
+                    <div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 rounded-bl-lg z-10">FREE SETUP OFFER</div>
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="mail-plus" class="w-6 h-6"></i>
                     </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Email Lead Nurturing</h3>
+                    <p class="text-slate-600 mb-4 leading-relaxed">Don't let paid clicks go to waste. I build automated backend sequences that trigger immediately when a prospect shows interest, handling objections and turning cold clicks into booked calls.</p>
+                    <ul class="space-y-2 text-sm text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Welcome & Nurture Series</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Lead Magnet Delivery</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Automated Follow-ups</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition-shadow relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Technical & Cloud Architecture</h3>
+                    <p class="text-slate-600 mb-4 leading-relaxed">With my background as a Cloud Architect and Gen AI specialist, I ensure your tracking infrastructure is flawless. From Google Tag Manager to server-side tracking, your data will be accurate.</p>
+                    <ul class="space-y-2 text-sm text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> LLM & Gen AI Integrations</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Advanced Analytics Setup</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Azure & Google Cloud</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. Contact Section & CTA -->
-    <section id="contact" class="py-20 bg-gray-100">
-        <div class="max-w-4xl mx-auto px-4">
-            <h2 class="text-4xl font-bold text-gray-800 text-center mb-4">Let's Discuss Your Project</h2>
-            <p class="text-xl text-gray-600 text-center mb-8">
-                Fill out the form below to initiate a discussion about your campaign needs and strategic goals.
-            </p>
-
-            <div class="bg-white p-6 sm:p-10 rounded-xl shadow-lg border border-gray-200">
-                <form id="contactForm" class="space-y-6">
-                    <!-- Name and Email Fields -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
-                            <input type="text" id="name" name="name" required
-                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150">
-                        </div>
-                        <div>
-                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Business Email</label>
-                            <input type="email" id="email" name="email" required
-                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150">
-                        </div>
-                    </div>
-
-                    <!-- Company and Budget -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                         <div>
-                            <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Company/Website URL (Optional)</label>
-                            <input type="text" id="company" name="company"
-                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150">
-                        </div>
-                        <div>
-                            <label for="budget" class="block text-sm font-medium text-gray-700 mb-1">Estimated Budget/Investment Range (INR)</label>
-                            <select id="budget" name="budget" required
-                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150 bg-white">
-                                <option value="">Select a range</option>
-                                <option value="5k-10k">₹5,000 - ₹10,000</option>
-                                <option value="10k-1L">₹10,000 - ₹1,00,000</option>
-                                <option value="1L+">₹1,00,000+ per month</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <!-- Message Field -->
-                    <div>
-                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Tell Me About Your Goals</label>
-                        <textarea id="message" name="message" rows="4" required
-                            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150"></textarea>
-                    </div>
-
-                    <!-- Submission Button and Message -->
-                    <div class="text-center">
-                        <button type="submit" class="btn-primary bg-primary text-gray-900 px-8 py-3 text-lg font-bold rounded-full uppercase tracking-wider hover:bg-emerald-600 w-full sm:w-auto">
-                            Send Inquiry
-                        </button>
-                    </div>
-                    
-                    <div id="formMessage" class="mt-4 text-center text-lg hidden p-3 rounded-lg border"></div>
-
-                </form>
-            </div>
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-white border-y border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-dark mb-12 text-center">9+ Years of Digital Expertise</h2>
             
-            <div class="mt-12 text-gray-500 text-center text-sm">
-                <p>Alternatively: Email: <a href="mailto:vikram.singh165@gmail.com" class="text-gray-700 hover:text-primary">vikram.singh165@gmail.com</a> | Phone: +91-7982748767</p>
-                <p class="mt-1">Vikram Singh | Delhi, India</p>
-            </div>
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-200 before:to-transparent">
+                
+                <!-- Experience Item 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-primary text-white shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm z-10">
+                        <i data-lucide="briefcase" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm">
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-bold text-dark text-lg">Cognizant</h3>
+                            <span class="text-sm font-medium text-primary bg-blue-50 px-2 py-1 rounded">7+ Yrs</span>
+                        </div>
+                        <div class="text-slate-500 text-sm font-medium mb-3">May 2025 - Present (Training Specialist)</div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Leading instructional design for Google Ads training. Leveraging Generative AI and LLMs for hyper-personalized learning experiences and improved operational efficiencies. Driving training development and strategic initiatives.
+                        </p>
+                    </div>
+                </div>
 
+                <!-- Experience Item 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-slate-200 text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm z-10">
+                        <i data-lucide="bar-chart" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:border-slate-300 transition-colors">
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-bold text-dark text-lg">Senior Process Executive</h3>
+                            <span class="text-sm font-medium text-slate-500">Cognizant</span>
+                        </div>
+                        <div class="text-slate-500 text-sm font-medium mb-3">Jan 2019 - Jul 2022</div>
+                        <ul class="text-slate-600 text-sm space-y-2 list-disc list-inside">
+                            <li>Worked with new-to-Google customers to align business goals with sustainable advertising solutions.</li>
+                            <li>Designed and managed performance-driven campaigns (Search, Display, Video, App).</li>
+                            <li>Optimized ad creatives, keywords, and bids to maximize ROI and lower CPA.</li>
+                            <li>Conducted advanced audience research and segmentation.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-slate-200 text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-sm z-10">
+                        <i data-lucide="headset" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:border-slate-300 transition-colors">
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-bold text-dark text-lg">Tech Solutions & ITES</h3>
+                            <span class="text-sm font-medium text-slate-500">Various</span>
+                        </div>
+                        <div class="text-slate-500 text-sm font-medium mb-3">2015 - 2018</div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-2">
+                            Extensive foundational experience in complex technical troubleshooting and customer resolution with top global brands.
+                        </p>
+                        <ul class="text-slate-600 text-sm space-y-1 list-disc list-inside">
+                            <li>Accenture (Google Pay Tech Support)</li>
+                            <li>Quatrro (Solutions Engineer, maintained >90% FCR)</li>
+                            <li>iEnergizer (Electronic Arts Worldwide CS)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
         </div>
     </section>
 
+    <!-- Certifications Section -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-dark mb-8 text-center">Technical & Marketing Certifications</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-medium text-slate-700 shadow-sm flex items-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-primary"></i> Google Ads Search Campaigns
+                </span>
+                <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-medium text-slate-700 shadow-sm flex items-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-primary"></i> Google My Business
+                </span>
+                <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-medium text-slate-700 shadow-sm flex items-center gap-2">
+                    <i data-lucide="cloud" class="w-4 h-4 text-primary"></i> Azure Infrastructure (AZ-305)
+                </span>
+                <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-medium text-slate-700 shadow-sm flex items-center gap-2">
+                    <i data-lucide="cloud" class="w-4 h-4 text-primary"></i> Google Cloud Skill Badges
+                </span>
+                <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-sm font-medium text-slate-700 shadow-sm flex items-center gap-2">
+                    <i data-lucide="book-open" class="w-4 h-4 text-primary"></i> McKinsey Forward Program
+                </span>
+            </div>
+            <div class="text-center mt-8">
+                <p class="text-slate-500 text-sm">M.Sc, Information Technology • Annamalai University</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="py-24 bg-dark text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to stop guessing and start scaling?</h2>
+            <p class="text-slate-300 text-lg mb-10 max-w-2xl mx-auto">
+                Let's look at your current campaigns. I'll show you exactly where your ad budget is leaking and how my free automated email sequence can plug the gap.
+            </p>
+            
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-8 rounded-2xl max-w-md mx-auto mb-10">
+                <div class="flex items-center justify-center gap-4 mb-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-primary rounded-full flex items-center justify-center shadow-inner">
+                        <span class="text-2xl font-bold">VS</span>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold mb-1">Vikram Singh</h3>
+                <p class="text-blue-300 text-sm mb-6">Performance Marketing & Cloud Architect</p>
+                
+                <div class="space-y-4">
+                    <a href="mailto:vikram.singh165@gmail.com" class="flex items-center justify-center gap-3 bg-white text-dark px-6 py-3 rounded-lg font-semibold hover:bg-slate-100 transition-colors w-full">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                        vikram.singh165@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/vikram-singh-41b600ab" target="_blank" class="flex items-center justify-center gap-3 bg-transparent border border-white/30 text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors w-full">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        Connect on LinkedIn
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-slate-400 text-sm">Based in Delhi, India • Serving Clients Globally</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-8 border-t border-slate-800 text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="text-slate-500 text-sm">
+                &copy; <script>document.write(new Date().getFullYear())</script> Vikram Singh. All rights reserved. <br>
+                <span class="text-xs mt-2 inline-block">Designed for ROI. Built for Scale.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons & Mobile Menu Script -->
     <script>
-        document.getElementById('contactForm').addEventListener('submit', function(event) {
-            event.preventDefault();
-            
-            const form = event.target;
-            const formMessage = document.getElementById('formMessage');
-            
-            // Collect form data (for console logging in this static example)
-            const formData = {
-                name: form.elements['name'].value,
-                email: form.elements['email'].value,
-                company: form.elements['company'].value,
-                budget: form.elements['budget'].value,
-                message: form.elements['message'].value,
-            };
+        lucide.createIcons();
+        
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
 
-            console.log("Form Submitted:", formData);
-
-            // --- Real-world action would go here (e.g., fetch(backend_endpoint, {method: 'POST', body: JSON.stringify(formData)})
-
-            // Simulate successful submission
-            formMessage.classList.remove('hidden', 'text-red-600', 'border-red-300');
-            formMessage.classList.add('text-green-600', 'border-green-300', 'bg-green-50');
-            formMessage.innerHTML = 'Thank you for your inquiry! I will respond within 1 business day.';
-            
-            // Clear form fields after success
-            form.reset();
-
-            // Hide the message after 5 seconds
-            setTimeout(() => {
-                formMessage.classList.add('hidden');
-            }, 5000);
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
         });
     </script>
 </body>
